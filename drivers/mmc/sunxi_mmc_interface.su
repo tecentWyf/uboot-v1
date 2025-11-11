@@ -1,0 +1,4 @@
+sunxi_mmc_interface.c:207:14:mmc_bread_mass_pro	24	static
+sunxi_mmc_interface.c:17:14:mmc_do_burn_boot	32	static
+sunxi_mmc_interface.c:182:14:mmc_bwrite_mass_pro	32	static
+sunxi_mmc_interface.c:535:5:mmc_init_blk_ops	0	static

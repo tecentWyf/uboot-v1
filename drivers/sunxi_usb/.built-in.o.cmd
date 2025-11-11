@@ -1,0 +1,1 @@
+cmd_drivers/sunxi_usb/built-in.o :=  /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/../gcc-linaro/bin/arm-linux-gnueabi-ld.bfd     -r -o drivers/sunxi_usb/built-in.o drivers/sunxi_usb/usbc.o drivers/sunxi_usb/usbc_dev.o drivers/sunxi_usb/usbc_dma.o drivers/sunxi_usb/usbc_host.o drivers/sunxi_usb/usbc_phy.o 

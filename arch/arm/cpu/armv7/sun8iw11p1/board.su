@@ -1,0 +1,5 @@
+board.c:56:5:power_source_init	40	static
+board.c:147:5:sunxi_probe_securemode	0	static
+board.c:170:5:sunxi_set_secure_mode	0	static
+board.c:190:5:sunxi_get_securemode	0	static
+board.c:195:5:sunxi_probe_secure_monitor	0	static

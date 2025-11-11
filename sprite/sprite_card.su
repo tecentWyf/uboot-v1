@@ -1,0 +1,17 @@
+sprite_card.c:275:12:__download_normal_part	1080	static
+sprite_card.c:79:6:sprite_card_firmware_start	0	static
+sprite_card.c:99:5:sprite_card_firmware_probe	8	static
+sprite_card.c:126:5:sprite_card_fetch_download_map	16	static
+sprite_card.c:161:5:sprite_card_fetch_mbr	24	static
+sprite_card.c:674:5:sunxi_sprite_deal_part	72	static
+sprite_card.c:795:5:sunxi_sprite_deal_uboot	4194320	static
+sprite_card.c:858:5:sunxi_sprite_deal_boot0	1048592	static
+sprite_card.c:913:5:sunxi_sprite_deal_recorvery_boot	5242896	static
+sprite_card.c:1022:5:sunxi_sprite_deal_ext_phy_part	168	static
+sprite_card.c:1178:5:card_download_uboot	16	static
+sprite_card.c:1211:5:card_download_boot0	24	static
+sprite_card.c:1335:5:card_download_standard_mbr	544	static
+sprite_card.c:1429:5:card_erase	64	static
+sprite_card.c:1553:5:sunxi_card_fill_boot0_magic	33816	static
+sprite_card.c:1622:5:sunxi_sprite_deal_part_from_sysrevoery	32	static
+sprite_card.c:1700:5:__imagehd	0	static

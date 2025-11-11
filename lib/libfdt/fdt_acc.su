@@ -1,0 +1,9 @@
+fdt_acc.c:15:5:fdtfast_search_head	40	static
+fdt_acc.c:71:22:fdtfast_search_prop	40	static
+fdt_acc.c:99:5:fdtfast_path_offset	24	static
+fdt_acc.c:140:5:fdtfast_setprop_string	16	static
+fdt_acc.c:175:5:fdtfast_set_node_status	8	static
+fdt_acc.c:207:5:fdtfast_setprop_u32	16	static
+fdt_acc.c:232:5:fdtfast_getprop_u32	16	static
+fdt_acc.c:269:5:fdtfast_getprop_string	16	static
+fdt_acc.c:295:5:fdtfast_getprop_gpio	64	static

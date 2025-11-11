@@ -1,0 +1,8 @@
+cmd_sunxi_bmp.c:49:12:do_sunxi_bmp_info	88	static
+cmd_sunxi_bmp.c:505:12:sunxi_bmp_show	24	static
+cmd_sunxi_bmp.c:373:5:sunxi_bmp_dipslay_screen	24	static
+cmd_sunxi_bmp.c:420:5:sunxi_bmp_decode	56	static
+cmd_sunxi_bmp.c:99:12:do_sunxi_bmp_display	104	static
+cmd_sunxi_bmp.c:356:5:sunxi_bmp_display_mem	16	static
+cmd_sunxi_bmp.c:309:5:sunxi_bmp_display	120	static
+cmd_sunxi_bmp.c:520:5:do_sunxi_logo	0	static

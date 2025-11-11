@@ -1,0 +1,1 @@
+cmd_examples/standalone/hello_world.srec := /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/../gcc-linaro/bin/arm-linux-gnueabi-objcopy -O srec  examples/standalone/hello_world examples/standalone/hello_world.srec

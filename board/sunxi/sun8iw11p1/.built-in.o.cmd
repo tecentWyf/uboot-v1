@@ -1,0 +1,1 @@
+cmd_board/sunxi/sun8iw11p1/built-in.o :=  /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/../gcc-linaro/bin/arm-linux-gnueabi-ld.bfd     -r -o board/sunxi/sun8iw11p1/built-in.o board/sunxi/sun8iw11p1/sun8iw11p1.o 

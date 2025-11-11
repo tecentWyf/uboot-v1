@@ -1,0 +1,15 @@
+board_common.c:35:6:sunxi_update_subsequent_processing	8	static
+board_common.c:67:6:sunxi_fastboot_init	1104	static
+board_common.c:204:5:update_bootcmd	4384	static
+board_common.c:357:5:disable_node	16	static
+board_common.c:378:6:dragonboard_handler	0	static
+board_common.c:427:5:update_fdt_para_for_kernel	48	static
+board_common.c:518:5:get_boot_work_mode	0	static
+board_common.c:523:5:get_boot_storage_type	0	static
+board_common.c:528:5:get_boot_dram_para_addr	0	static
+board_common.c:533:5:get_boot_dram_para_size	0	static
+board_common.c:538:5:get_boot_dram_update_flag	0	static
+board_common.c:549:6:set_boot_dram_update_flag	0	static
+board_common.c:578:5:get_debugmode_flag	16	static
+board_common.c:616:5:update_dram_para_for_ota	16	static
+board_common.c:654:5:board_late_init	8	static

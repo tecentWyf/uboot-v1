@@ -1,0 +1,13 @@
+usb_efex.c:585:13:sunxi_efex_reset	0	static
+usb_efex.c:608:14:sunxi_efex_usb_rx_dma_isr	0	static
+usb_efex.c:630:14:sunxi_efex_usb_tx_dma_isr	0	static
+usb_efex.c:773:13:__sunxi_usb_efex_fill_status	16	static
+usb_efex.c:1464:13:dram_data_recv_finish	24	static
+usb_efex.c:654:12:sunxi_efex_standard_req_op	40	static
+usb_efex.c:549:12:sunxi_efex_exit	8	static
+usb_efex.c:489:12:sunxi_efex_init	16	static
+usb_efex.c:724:12:sunxi_efex_nonstandard_req_op	8	static
+usb_efex.c:86:5:mini_tolower	0	static
+usb_efex.c:94:5:mini_htoi	16	static
+usb_efex.c:804:12:__sunxi_usb_efex_op_cmd	272	static
+usb_efex.c:1593:12:sunxi_efex_state_loop	24	static

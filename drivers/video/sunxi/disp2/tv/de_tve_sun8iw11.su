@@ -1,0 +1,13 @@
+de_tve_sun8iw11.c:18:5:tve_low_set_reg_base	8	static
+de_tve_sun8iw11.c:27:5:tve_low_set_top_reg_base	0	static
+de_tve_sun8iw11.c:33:5:tve_low_init	40	static
+de_tve_sun8iw11.c:67:5:tve_low_dac_enable	0	static
+de_tve_sun8iw11.c:80:5:tve_low_dac_disable	0	static
+de_tve_sun8iw11.c:91:5:tve_low_open	0	static
+de_tve_sun8iw11.c:98:5:tve_low_close	0	static
+de_tve_sun8iw11.c:105:5:tve_low_set_tv_mode	0	static
+de_tve_sun8iw11.c:484:5:tve_low_get_dac_status	8	static
+de_tve_sun8iw11.c:502:5:tve_low_dac_autocheck_enable	0	static
+de_tve_sun8iw11.c:518:5:tve_low_dac_autocheck_disable	12	static
+de_tve_sun8iw11.c:529:5:tve_low_get_sid	0	static
+de_tve_sun8iw11.c:543:5:tve_low_enhance	0	static

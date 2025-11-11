@@ -1,0 +1,14 @@
+sunxi_i2c.c:115:14:i2c_sendstart	0	static
+sunxi_i2c.c:190:14:i2c_sendslaveaddr	0	static
+sunxi_i2c.c:239:14:i2c_sendbyteaddr	0	static
+sunxi_i2c.c:397:14:i2c_stop	0	static
+sunxi_i2c.c:572:5:sunxi_i2c_read	32	static
+sunxi_i2c.c:649:5:sunxi_i2c_write	32	static
+sunxi_i2c.c:702:12:i2c_io_null	0	static
+sunxi_i2c.c:437:6:i2c_set_clock	16	static
+sunxi_i2c.c:488:6:sunxi_i2c_bus_setting	24	static
+sunxi_i2c.c:508:5:sunxi_i2c_init	24	static
+sunxi_i2c.c:534:6:sunxi_i2c_exit	0	static
+sunxi_i2c.c:708:5:i2c_read	24	static
+sunxi_i2c.c:713:5:i2c_write	24	static
+sunxi_i2c.c:752:6:i2c_init	16	static

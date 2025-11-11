@@ -1,0 +1,1 @@
+cmd_drivers/input/built-in.o :=  /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/../gcc-linaro/bin/arm-linux-gnueabi-ld.bfd     -r -o drivers/input/built-in.o drivers/input/input.o drivers/input/key_matrix.o 

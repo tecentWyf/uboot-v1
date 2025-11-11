@@ -1,0 +1,3 @@
+power_check.c:28:5:__sunxi_bmp_display	0	static
+power_check.c:89:5:ProbePreSystemMode	8	static
+power_check.c:217:5:PowerCheck	24	static

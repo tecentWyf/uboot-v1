@@ -1,0 +1,10 @@
+clock.c:397:5:sunxi_clock_get_pll6	0	static
+clock.c:409:5:sunxi_clock_get_corepll	8	static
+clock.c:443:5:sunxi_clock_get_axi	8	static
+clock.c:455:5:sunxi_clock_get_ahb	8	static
+clock.c:486:5:sunxi_clock_get_apb	8	static
+clock.c:509:5:sunxi_clock_get_mbus	8	static
+clock.c:541:5:pll_lock_is_new_mode	0	static
+clock.c:549:6:enable_pll_lock_bit	0	static
+clock.c:557:6:disable_pll_lock_bit	0	static
+clock.c:566:5:sunxi_clock_set_corepll	32	static

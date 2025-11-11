@@ -1,0 +1,8 @@
+cmd_boota.c:57:5:__do_sunxi_boot_signature	0	static
+cmd_boota.c:71:6:do_nonsec_virt_switch	0	static
+cmd_boota.c:94:7:announce_and_cleanup	8	static
+cmd_boota.c:157:6:get_arch_type	0	static
+cmd_boota.c:165:5:do_boota_linux	16	static
+cmd_boota.c:194:8:memcpy2	16	static
+cmd_boota.c:210:6:update_bootargs	1160	static
+cmd_boota.c:240:5:do_boota	32	static

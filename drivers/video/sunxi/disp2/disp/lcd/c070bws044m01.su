@@ -1,0 +1,10 @@
+c070bws044m01.c:435:12:LCD_user_defined_func	0	static
+c070bws044m01.c:83:12:LCD_close_flow	8	static
+c070bws044m01.c:109:13:LCD_power_off	8	static
+c070bws044m01.c:424:13:LCD_panel_exit	8	static
+c070bws044m01.c:127:13:LCD_bl_close	8	static
+c070bws044m01.c:73:12:LCD_open_flow	8	static
+c070bws044m01.c:120:13:LCD_bl_open	8	static
+c070bws044m01.c:406:13:LCD_panel_init	24	static
+c070bws044m01.c:93:13:LCD_power_on	8	static
+c070bws044m01.c:16:13:LCD_cfg_panel_info	168	static

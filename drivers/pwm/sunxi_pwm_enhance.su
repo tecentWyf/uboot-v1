@@ -1,0 +1,12 @@
+sunxi_pwm_enhance.c:370:5:sunxi_pwm_set_polarity	8	static
+sunxi_pwm_enhance.c:347:12:sunxi_pwm_pin_set_state	48	static
+sunxi_pwm_enhance.c:551:13:sunxi_pwm_disable	48	static
+sunxi_pwm_enhance.c:514:12:sunxi_pwm_enable	40	static
+sunxi_pwm_enhance.c:391:5:sunxi_pwm_config	128	static
+sunxi_pwm_enhance.c:603:6:sunxi_pwm_init	0	static
+sunxi_pwm_enhance.c:607:5:pwm_config	8	static
+sunxi_pwm_enhance.c:624:5:pwm_enable	8	static
+sunxi_pwm_enhance.c:639:5:pwm_disable	8	static
+sunxi_pwm_enhance.c:654:5:pwm_set_polarity	8	static
+sunxi_pwm_enhance.c:669:5:pwm_init	0	static
+sunxi_pwm_enhance.c:674:5:pwm_request	152	static

@@ -1,0 +1,11 @@
+ehci-sunxi.c:81:7:config_usb_pin	72	static
+ehci-sunxi.c:117:5:alloc_pin	8	static
+ehci-sunxi.c:142:6:free_pin	8	static
+ehci-sunxi.c:169:5:open_usb_clock	8	static
+ehci-sunxi.c:214:5:close_usb_clock	8	static
+ehci-sunxi.c:257:6:usb_passby	0	static
+ehci-sunxi.c:290:6:sunxi_set_vbus	0	static
+ehci-sunxi.c:315:5:sunxi_start_ehci	16	static
+ehci-sunxi.c:344:6:sunxi_stop_ehci	8	static
+ehci-sunxi.c:357:5:ehci_hcd_init	32	static
+ehci-sunxi.c:383:5:ehci_hcd_stop	8	static

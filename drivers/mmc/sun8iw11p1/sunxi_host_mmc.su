@@ -1,0 +1,4 @@
+sunxi_host_mmc.c:385:6:mmc_change_dtb_for_dragonboard_test	160	static
+sunxi_host_mmc.c:1037:5:mmc_clk_io_onoff	0	static
+sunxi_host_mmc.c:1089:5:sunxi_mmc_init	192	static
+sunxi_host_mmc.c:1201:5:sunxi_mmc_exit	8	static

@@ -1,0 +1,353 @@
+Archive member included because of file (symbol)
+
+/data/home/forlinx/work/lichee/brandy/gcc-linaro/bin/../lib/gcc/arm-linux-gnueabi/4.6.3/libgcc.a(_udivsi3.o)
+                              /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/arch/arm/cpu/armv7/sun8iw11p1/dram/libdram.o (__aeabi_uidiv)
+/data/home/forlinx/work/lichee/brandy/gcc-linaro/bin/../lib/gcc/arm-linux-gnueabi/4.6.3/libgcc.a(_divsi3.o)
+                              /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/fes_init/spl/libsource_spl.o (__aeabi_idiv)
+/data/home/forlinx/work/lichee/brandy/gcc-linaro/bin/../lib/gcc/arm-linux-gnueabi/4.6.3/libgcc.a(_dvmd_lnx.o)
+                              /data/home/forlinx/work/lichee/brandy/gcc-linaro/bin/../lib/gcc/arm-linux-gnueabi/4.6.3/libgcc.a(_udivsi3.o) (__aeabi_idiv0)
+
+Memory Configuration
+
+Name             Origin             Length             Attributes
+*default*        0x00000000         0xffffffff
+
+Linker script and memory map
+
+LOAD /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/arch/arm/cpu/armv7/sun8iw11p1/dram/libchipid.o
+LOAD /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/arch/arm/cpu/armv7/sun8iw11p1/dram/libdram.o
+LOAD /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/fes_init/main/libmain.o
+LOAD /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/fes_init/spl/libsource_spl.o
+LOAD /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/spl/lib/libgeneric.o
+LOAD /data/home/forlinx/work/lichee/brandy/gcc-linaro/bin/../lib/gcc/arm-linux-gnueabi/4.6.3/libgcc.a
+                0x00008000                . = 0x8000
+                0x00008000                . = ALIGN (0x4)
+
+.head           0x00008000      0x2f8
+ main/fes_head.o(.rodata)
+ .rodata        0x00008000      0x2f8 main/fes_head.o
+                0x00008000                fes1_head
+
+.text           0x000082f8     0x361c
+ main/fes1_entry.o(.text)
+ .text          0x000082f8       0x40 main/fes1_entry.o
+                0x000082f8                _start
+ *(.text)
+ .text          0x00008338      0x138 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/arch/arm/cpu/armv7/sun8iw11p1/dram/libchipid.o
+                0x00008338                chip_soc_ver_init
+                0x0000839c                get_awchipid
+                0x00008440                check_ic_chipid
+                0x00008454                id_judge_fun
+ .text          0x00008470     0x1b0c /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/arch/arm/cpu/armv7/sun8iw11p1/dram/libdram.o
+                0x00008470                dram_udelay
+                0x00008474                paraconfig
+                0x00008480                dram_enable_all_master
+                0x00008494                dram_disable_all_master
+                0x000084a4                bit_delay_compensation
+                0x000086c0                dram_vol_set
+                0x00008708                set_master_priority
+                0x00008800                auto_cal_timing
+                0x00008824                auto_set_timing_para
+                0x00008e88                ccm_set_pll_ddr1_sscg
+                0x00008f28                ccm_set_pll_ddr0_sscg
+                0x00008f94                ccm_set_pll_ddr0_clk
+                0x00009034                ccm_set_pll_ddr1_clk
+                0x000090ac                mctl_sys_init
+                0x000091d0                mctl_com_init
+                0x000092f0                mctl_channel_init
+                0x0000961c                DRAMC_get_dram_size
+                0x00009670                dqs_gate_detect
+                0x00009720                time_out_detect
+                0x000098fc                dramc_simple_wr_test
+                0x00009974                mctl_core_init
+                0x00009994                auto_scan_dram_type
+                0x00009b14                auto_scan_dram_rank_width
+                0x00009b68                auto_scan_dram_size
+                0x00009d04                auto_scan_dram_config
+                0x00009d64                init_DRAM
+                0x00009efc                crc_16_sd
+                0x00009f20                disturb_coding_sd
+                0x00009f32                bond_id_check
+ .text          0x00009f7c       0x48 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/fes_init/main/libmain.o
+                0x00009fbc                raise
+                0x00009fc0                __aeabi_unwind_cpp_pr0
+ .text          0x00009fc4      0xbde /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/fes_init/spl/libsource_spl.o
+                0x00009fc4                timer_init
+                0x0000a000                __msdelay
+                0x0000a018                __usdelay
+                0x0000a030                timer_exit
+                0x0000a034                boot_set_gpio
+                0x0000a2bc                sunxi_serial_init
+                0x0000a324                sunxi_serial_putc
+                0x0000a338                sunxi_serial_getc
+                0x0000a34c                sunxi_serial_tstc
+                0x0000a35c                enable_pll_lock_bit
+                0x0000a36c                disable_pll_lock_bit
+                0x0000a37c                set_pll_cpux_axi
+                0x0000a3e8                set_pll_periph0_ahb_apb
+                0x0000a444                set_pll_dma
+                0x0000a46c                set_pll_mbus
+                0x0000a4ac                set_ce_gating
+                0x0000a4c8                set_pll
+                0x0000a534                reset_pll
+                0x0000a598                set_gpio_gate
+                0x0000a6d4                set_i2c_clock
+                0x0000a708                i2c_init
+                0x0000a814                i2c_exit
+                0x0000a824                i2c_read
+                0x0000a95c                i2c_write
+                0x0000a9ec                axp_i2c_read
+                0x0000aa64                axp_i2c_write
+                0x0000aa78                set_ddr_voltage
+                0x0000ab10                set_rtc_voltage
+                0x0000ab9c                sid_read_key
+                0x0000aba0                sid_read_rotpk
+ *fill*         0x0000aba2        0x2 00
+ .text          0x0000aba4      0x838 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/spl/lib/libgeneric.o
+                0x0000abcc                int_to_string_dec
+                0x0000ac38                int_to_string_hex
+                0x0000ac58                vsprintf
+                0x0000acf6                puts
+                0x0000ad0a                sprintf
+                0x0000ad22                stick_printf
+                0x0000ad60                printf
+                0x0000ad90                strcpy
+                0x0000ada0                strncpy
+                0x0000adb4                strcat
+                0x0000add0                strncat
+                0x0000adfc                strcmp
+                0x0000ae12                strncmp
+                0x0000ae30                strchr
+                0x0000ae48                strlen
+                0x0000ae58                strrchr
+                0x0000ae78                strnlen
+                0x0000ae8e                strspn
+                0x0000aeb2                memset
+                0x0000aebc                memcpy
+                0x0000aec8                memcmp
+                0x0000aee4                memscan
+                0x0000aefc                strstr
+                0x0000af30                memchr
+                0x0000af4c                boot0_jump
+                0x0000af74                memset0
+                0x0000b02c                memcpy0
+ *fill*         0x0000b3dc        0x4 00
+ .text          0x0000b3e0      0x278 /data/home/forlinx/work/lichee/brandy/gcc-linaro/bin/../lib/gcc/arm-linux-gnueabi/4.6.3/libgcc.a(_udivsi3.o)
+                0x0000b3e0                __udivsi3
+                0x0000b3e0                __aeabi_uidiv
+                0x0000b63c                __aeabi_uidivmod
+ .text          0x0000b658      0x2b0 /data/home/forlinx/work/lichee/brandy/gcc-linaro/bin/../lib/gcc/arm-linux-gnueabi/4.6.3/libgcc.a(_divsi3.o)
+                0x0000b658                __aeabi_idiv
+                0x0000b658                __divsi3
+                0x0000b8ec                __aeabi_idivmod
+ .text          0x0000b908        0xc /data/home/forlinx/work/lichee/brandy/gcc-linaro/bin/../lib/gcc/arm-linux-gnueabi/4.6.3/libgcc.a(_dvmd_lnx.o)
+                0x0000b908                __aeabi_ldiv0
+                0x0000b908                __aeabi_idiv0
+ .text          0x0000b914        0x0 main/fes_head.o
+
+.glue_7         0x0000b914        0x0
+ .glue_7        0x00000000        0x0 linker stubs
+
+.glue_7t        0x0000b914        0x0
+ .glue_7t       0x00000000        0x0 linker stubs
+
+.vfp11_veneer   0x0000b914        0x0
+ .vfp11_veneer  0x00000000        0x0 linker stubs
+
+.v4_bx          0x0000b914        0x0
+ .v4_bx         0x00000000        0x0 linker stubs
+
+.iplt           0x0000b914        0x0
+ .iplt          0x00000000        0x0 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/arch/arm/cpu/armv7/sun8iw11p1/dram/libchipid.o
+
+.text.startup   0x0000b914       0x78
+ .text.startup  0x0000b914       0x78 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/fes_init/main/libmain.o
+                0x0000b914                main
+                0x0000b990                . = ALIGN (0x10)
+
+.rodata         0x0000b990       0x51
+ *(.rodata)
+ .rodata        0x0000b990       0x40 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/fes_init/spl/libsource_spl.o
+ .rodata        0x0000b9d0       0x11 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/spl/lib/libgeneric.o
+
+.rodata.str1.1  0x0000b9e1      0x466
+ .rodata.str1.1
+                0x0000b9e1       0x53 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/arch/arm/cpu/armv7/sun8iw11p1/dram/libchipid.o
+ .rodata.str1.1
+                0x0000ba34      0x2b0 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/arch/arm/cpu/armv7/sun8iw11p1/dram/libdram.o
+ .rodata.str1.1
+                0x0000bce4       0x58 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/fes_init/main/libmain.o
+ .rodata.str1.1
+                0x0000bd3c       0xfe /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/fes_init/spl/libsource_spl.o
+                                0x11a (size before relaxing)
+ .rodata.str1.1
+                0x0000be3a        0xd /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/spl/lib/libgeneric.o
+
+.rel.dyn        0x0000be48        0x0
+ .rel.iplt      0x00000000        0x0 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/arch/arm/cpu/armv7/sun8iw11p1/dram/libchipid.o
+                0x0000be50                . = ALIGN (0x10)
+
+.data           0x0000be50        0x8
+ *(.data)
+ .data          0x0000be50        0x0 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/arch/arm/cpu/armv7/sun8iw11p1/dram/libchipid.o
+ .data          0x0000be50        0x0 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/arch/arm/cpu/armv7/sun8iw11p1/dram/libdram.o
+ .data          0x0000be50        0x0 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/fes_init/main/libmain.o
+ .data          0x0000be50        0x4 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/fes_init/spl/libsource_spl.o
+ .data          0x0000be54        0x4 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/spl/lib/libgeneric.o
+                0x0000be54                debug_mode
+ .data          0x0000be58        0x0 /data/home/forlinx/work/lichee/brandy/gcc-linaro/bin/../lib/gcc/arm-linux-gnueabi/4.6.3/libgcc.a(_udivsi3.o)
+ .data          0x0000be58        0x0 /data/home/forlinx/work/lichee/brandy/gcc-linaro/bin/../lib/gcc/arm-linux-gnueabi/4.6.3/libgcc.a(_divsi3.o)
+ .data          0x0000be58        0x0 /data/home/forlinx/work/lichee/brandy/gcc-linaro/bin/../lib/gcc/arm-linux-gnueabi/4.6.3/libgcc.a(_dvmd_lnx.o)
+ .data          0x0000be58        0x0 main/fes_head.o
+ .data          0x0000be58        0x0 main/fes1_entry.o
+
+.igot.plt       0x0000be58        0x0
+ .igot.plt      0x00000000        0x0 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/arch/arm/cpu/armv7/sun8iw11p1/dram/libchipid.o
+                0x0000be58                . = ALIGN (0x4)
+
+.bss            0x0000be58        0x4
+                0x0000be58                __bss_start = .
+ *(.bss)
+ .bss           0x0000be58        0x0 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/arch/arm/cpu/armv7/sun8iw11p1/dram/libchipid.o
+ .bss           0x0000be58        0x0 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/arch/arm/cpu/armv7/sun8iw11p1/dram/libdram.o
+ .bss           0x0000be58        0x0 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/fes_init/main/libmain.o
+ .bss           0x0000be58        0x4 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/fes_init/spl/libsource_spl.o
+ .bss           0x0000be5c        0x0 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/spl/lib/libgeneric.o
+ .bss           0x0000be5c        0x0 /data/home/forlinx/work/lichee/brandy/gcc-linaro/bin/../lib/gcc/arm-linux-gnueabi/4.6.3/libgcc.a(_udivsi3.o)
+ .bss           0x0000be5c        0x0 /data/home/forlinx/work/lichee/brandy/gcc-linaro/bin/../lib/gcc/arm-linux-gnueabi/4.6.3/libgcc.a(_divsi3.o)
+ .bss           0x0000be5c        0x0 /data/home/forlinx/work/lichee/brandy/gcc-linaro/bin/../lib/gcc/arm-linux-gnueabi/4.6.3/libgcc.a(_dvmd_lnx.o)
+ .bss           0x0000be5c        0x0 main/fes_head.o
+ .bss           0x0000be5c        0x0 main/fes1_entry.o
+                0x0000be5c                . = ALIGN (0x4)
+                0x0000be5c                __bss_end = .
+                0x0000be5c                _end = .
+OUTPUT(fes1.axf elf32-littlearm)
+
+.comment        0x00000000       0x64
+ .comment       0x00000000       0x64 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/arch/arm/cpu/armv7/sun8iw11p1/dram/libchipid.o
+                                 0x65 (size before relaxing)
+ .comment       0x00000000       0xca /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/arch/arm/cpu/armv7/sun8iw11p1/dram/libdram.o
+ .comment       0x00000000       0x65 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/fes_init/main/libmain.o
+ .comment       0x00000000      0x25e /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/fes_init/spl/libsource_spl.o
+ .comment       0x00000000      0x12f /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/spl/lib/libgeneric.o
+ .comment       0x00000000       0x65 main/fes_head.o
+
+.note.GNU-stack
+                0x00000000        0x0
+ .note.GNU-stack
+                0x00000000        0x0 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/arch/arm/cpu/armv7/sun8iw11p1/dram/libchipid.o
+ .note.GNU-stack
+                0x00000000        0x0 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/arch/arm/cpu/armv7/sun8iw11p1/dram/libdram.o
+ .note.GNU-stack
+                0x00000000        0x0 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/fes_init/main/libmain.o
+ .note.GNU-stack
+                0x00000000        0x0 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/fes_init/spl/libsource_spl.o
+ .note.GNU-stack
+                0x00000000        0x0 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/spl/lib/libgeneric.o
+ .note.GNU-stack
+                0x00000000        0x0 /data/home/forlinx/work/lichee/brandy/gcc-linaro/bin/../lib/gcc/arm-linux-gnueabi/4.6.3/libgcc.a(_udivsi3.o)
+ .note.GNU-stack
+                0x00000000        0x0 /data/home/forlinx/work/lichee/brandy/gcc-linaro/bin/../lib/gcc/arm-linux-gnueabi/4.6.3/libgcc.a(_divsi3.o)
+ .note.GNU-stack
+                0x00000000        0x0 /data/home/forlinx/work/lichee/brandy/gcc-linaro/bin/../lib/gcc/arm-linux-gnueabi/4.6.3/libgcc.a(_dvmd_lnx.o)
+ .note.GNU-stack
+                0x00000000        0x0 main/fes_head.o
+
+.ARM.attributes
+                0x00000000       0x33
+ .ARM.attributes
+                0x00000000       0x31 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/arch/arm/cpu/armv7/sun8iw11p1/dram/libchipid.o
+ .ARM.attributes
+                0x00000031       0x31 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/arch/arm/cpu/armv7/sun8iw11p1/dram/libdram.o
+ .ARM.attributes
+                0x00000062       0x31 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/fes_init/main/libmain.o
+ .ARM.attributes
+                0x00000093       0x31 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/fes_init/spl/libsource_spl.o
+ .ARM.attributes
+                0x000000c4       0x33 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/spl/lib/libgeneric.o
+ .ARM.attributes
+                0x000000f7       0x23 /data/home/forlinx/work/lichee/brandy/gcc-linaro/bin/../lib/gcc/arm-linux-gnueabi/4.6.3/libgcc.a(_udivsi3.o)
+ .ARM.attributes
+                0x0000011a       0x23 /data/home/forlinx/work/lichee/brandy/gcc-linaro/bin/../lib/gcc/arm-linux-gnueabi/4.6.3/libgcc.a(_divsi3.o)
+ .ARM.attributes
+                0x0000013d       0x23 /data/home/forlinx/work/lichee/brandy/gcc-linaro/bin/../lib/gcc/arm-linux-gnueabi/4.6.3/libgcc.a(_dvmd_lnx.o)
+ .ARM.attributes
+                0x00000160       0x31 main/fes_head.o
+ .ARM.attributes
+                0x00000191       0x23 main/fes1_entry.o
+
+.debug_aranges  0x00000000      0x208
+ .debug_aranges
+                0x00000000       0x20 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/arch/arm/cpu/armv7/sun8iw11p1/dram/libchipid.o
+ .debug_aranges
+                0x00000020       0x40 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/arch/arm/cpu/armv7/sun8iw11p1/dram/libdram.o
+ .debug_aranges
+                0x00000060       0x28 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/fes_init/main/libmain.o
+ .debug_aranges
+                0x00000088       0xc0 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/fes_init/spl/libsource_spl.o
+ .debug_aranges
+                0x00000148       0xa0 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/spl/lib/libgeneric.o
+ .debug_aranges
+                0x000001e8       0x20 main/fes1_entry.o
+
+.debug_info     0x00000000     0x6a53
+ .debug_info    0x00000000      0x486 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/arch/arm/cpu/armv7/sun8iw11p1/dram/libchipid.o
+ .debug_info    0x00000486     0x1651 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/arch/arm/cpu/armv7/sun8iw11p1/dram/libdram.o
+ .debug_info    0x00001ad7      0x724 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/fes_init/main/libmain.o
+ .debug_info    0x000021fb     0x2d50 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/fes_init/spl/libsource_spl.o
+ .debug_info    0x00004f4b     0x145a /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/spl/lib/libgeneric.o
+ .debug_info    0x000063a5      0x62b main/fes_head.o
+ .debug_info    0x000069d0       0x83 main/fes1_entry.o
+
+.debug_abbrev   0x00000000     0x1782
+ .debug_abbrev  0x00000000      0x152 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/arch/arm/cpu/armv7/sun8iw11p1/dram/libchipid.o
+ .debug_abbrev  0x00000152      0x415 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/arch/arm/cpu/armv7/sun8iw11p1/dram/libdram.o
+ .debug_abbrev  0x00000567      0x17a /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/fes_init/main/libmain.o
+ .debug_abbrev  0x000006e1      0xa79 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/fes_init/spl/libsource_spl.o
+ .debug_abbrev  0x0000115a      0x514 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/spl/lib/libgeneric.o
+ .debug_abbrev  0x0000166e      0x100 main/fes_head.o
+ .debug_abbrev  0x0000176e       0x14 main/fes1_entry.o
+
+.debug_line     0x00000000     0x29aa
+ .debug_line    0x00000000      0x1c4 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/arch/arm/cpu/armv7/sun8iw11p1/dram/libchipid.o
+ .debug_line    0x000001c4      0xc11 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/arch/arm/cpu/armv7/sun8iw11p1/dram/libdram.o
+ .debug_line    0x00000dd5      0x1d9 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/fes_init/main/libmain.o
+ .debug_line    0x00000fae     0x103f /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/fes_init/spl/libsource_spl.o
+ .debug_line    0x00001fed      0x7d8 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/spl/lib/libgeneric.o
+ .debug_line    0x000027c5      0x198 main/fes_head.o
+ .debug_line    0x0000295d       0x4d main/fes1_entry.o
+
+.debug_frame    0x00000000      0xa68
+ .debug_frame   0x00000000       0x7c /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/arch/arm/cpu/armv7/sun8iw11p1/dram/libchipid.o
+ .debug_frame   0x0000007c      0x314 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/arch/arm/cpu/armv7/sun8iw11p1/dram/libdram.o
+ .debug_frame   0x00000390       0x64 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/fes_init/main/libmain.o
+ .debug_frame   0x000003f4      0x370 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/fes_init/spl/libsource_spl.o
+ .debug_frame   0x00000764      0x2c4 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/spl/lib/libgeneric.o
+ .debug_frame   0x00000a28       0x20 /data/home/forlinx/work/lichee/brandy/gcc-linaro/bin/../lib/gcc/arm-linux-gnueabi/4.6.3/libgcc.a(_udivsi3.o)
+ .debug_frame   0x00000a48       0x20 /data/home/forlinx/work/lichee/brandy/gcc-linaro/bin/../lib/gcc/arm-linux-gnueabi/4.6.3/libgcc.a(_divsi3.o)
+
+.debug_str      0x00000000     0x1456
+ .debug_str     0x00000000      0x32f /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/arch/arm/cpu/armv7/sun8iw11p1/dram/libchipid.o
+                                0x38d (size before relaxing)
+ .debug_str     0x0000032f      0x5b2 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/arch/arm/cpu/armv7/sun8iw11p1/dram/libdram.o
+                                0x92b (size before relaxing)
+ .debug_str     0x000008e1      0x258 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/fes_init/main/libmain.o
+                                0x53e (size before relaxing)
+ .debug_str     0x00000b39      0x763 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/fes_init/spl/libsource_spl.o
+                               0x1993 (size before relaxing)
+ .debug_str     0x0000129c      0x1af /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/spl/lib/libgeneric.o
+                                0xa34 (size before relaxing)
+ .debug_str     0x0000144b        0xb main/fes_head.o
+                                0x4a8 (size before relaxing)
+
+.debug_loc      0x00000000     0x568e
+ .debug_loc     0x00000000      0x121 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/arch/arm/cpu/armv7/sun8iw11p1/dram/libchipid.o
+ .debug_loc     0x00000121     0x3357 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/arch/arm/cpu/armv7/sun8iw11p1/dram/libdram.o
+ .debug_loc     0x00003478       0x9b /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/fes_init/main/libmain.o
+ .debug_loc     0x00003513     0x16b3 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/fes_init/spl/libsource_spl.o
+ .debug_loc     0x00004bc6      0xac8 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/spl/lib/libgeneric.o
+
+.debug_ranges   0x00000000      0x518
+ .debug_ranges  0x00000000      0x288 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/arch/arm/cpu/armv7/sun8iw11p1/dram/libdram.o
+ .debug_ranges  0x00000288       0x18 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/fes_init/main/libmain.o
+ .debug_ranges  0x000002a0      0x278 /data/home/forlinx/work/lichee/brandy/u-boot-2014.07-v1/sunxi_spl/fes_init/spl/libsource_spl.o

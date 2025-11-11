@@ -1,0 +1,2 @@
+check_key_uart.c:138:5:check_update_key	32	static
+check_key_uart.c:185:5:check_uart_input	16	static

@@ -1,0 +1,17 @@
+sunxi_timer.c:181:13:timerX_callback_default	0	static
+sunxi_timer.c:208:6:timer1_func	8	static
+sunxi_timer.c:188:6:timer0_func	8	static
+sunxi_timer.c:45:7:get_tbclk	0	static
+sunxi_timer.c:55:5:timer_init	0	static
+sunxi_timer.c:73:6:timer_exit	0	static
+sunxi_timer.c:90:7:get_timer	0	static
+sunxi_timer.c:98:5:runtime_tick	0	static
+sunxi_timer.c:105:7:get_timer_masked	0	static
+sunxi_timer.c:121:6:__usdelay	0	static
+sunxi_timer.c:139:6:__msdelay	0	static
+sunxi_timer.c:158:20:get_ticks	0	static
+sunxi_timer.c:229:6:init_timer	0	static
+sunxi_timer.c:234:6:add_timer	24	static
+sunxi_timer.c:312:6:del_timer	16	static
+sunxi_timer.c:336:6:stick_printf	16	static
+sunxi_timer.c:348:6:tick0_printf	32	static
